@@ -1,0 +1,44 @@
+patient_id,hospital_site,specialty,pathway_status,weeks_waited,priority_level
+1001,Royal London,cardiology,Waiting,22,Routine
+1002,Newham,ORTHOPAEDICS,Waiting,14,Urgent
+1003,Whipps Cross,Dermatology,Completed,9,Routine
+1004,Mile End,neurology,Waiting,,Urgent
+1005,Royal London,Orthopaedics,Waiting,27,Routine
+1006,Newham,Cardiology,Completed,11,Routine
+1007,Whipps Cross,ophthalmology,Waiting,19,Routine
+1008,Mile End,ENT,Waiting,8,Urgent
+1009,Royal London,CARDIOLOGY,Waiting,24,Routine
+1010,Newham,Dermatology,Completed,6,Routine
+1010,Newham,Dermatology,Completed,6,Routine
+1011,Whipps Cross,Orthopaedics,Waiting,31,Routine
+1012,Mile End,Neurology,Completed,12,Urgent
+1013,Royal London,ent,Waiting,17,Routine
+1014,Newham,Ophthalmology,Waiting,21,Routine
+1015,Whipps Cross,Cardiology,Waiting,15,Urgent
+1016,Mile End,orthopaedics,Completed,10,Routine
+1017,Royal London,Dermatology,Waiting,,Routine
+1018,Newham,Neurology,Waiting,25,Routine
+1019,Whipps Cross,ENT,Completed,7,Urgent
+1020,Mile End,Cardiology,Waiting,20,Routine
+1021,Royal London,Ophthalmology,Completed,13,Routine
+1022,Newham,Orthopaedics,Waiting,29,Routine
+1023,Whipps Cross,neurology,Waiting,16,Urgent
+1024,Mile End,Dermatology,Waiting,19,Routine
+1025,Royal London,ENT,Completed,5,Routine
+1026,Newham,cardiology,Waiting,23,Routine
+1027,Whipps Cross,Ophthalmology,Waiting,12,Urgent
+1028,Mile End,Orthopaedics,Waiting,26,Routine
+1029,Royal London,Neurology,Completed,14,Routine
+1030,Newham,ent,Waiting,18,Routine
+1030,Newham,ent,Waiting,18,Routine
+1031,Whipps Cross,Dermatology,Waiting,21,Routine
+1032,Mile End,Ophthalmology,Completed,9,Urgent
+1033,Royal London,Orthopaedics,Waiting,33,Routine
+1034,Newham,Cardiology,Waiting,16,Urgent
+1035,Whipps Cross,Neurology,Completed,11,Routine
+1036,Mile End,ENT,Waiting,20,Routine
+1037,Royal London,dermatology,Completed,8,Routine
+1038,Newham,Ophthalmology,Waiting,24,Routine
+1039,Whipps Cross,Cardiology,Waiting,19,Routine
+1040,Mile End,Orthopaedics,Completed,13,Urgent
+
